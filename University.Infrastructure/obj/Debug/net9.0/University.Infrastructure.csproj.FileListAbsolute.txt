@@ -1,0 +1,5 @@
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net9.0\University.Infrastructure.csproj.AssemblyReference.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net9.0\University.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net9.0\University.Infrastructure.AssemblyInfoInputs.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net9.0\University.Infrastructure.AssemblyInfo.cs
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net9.0\University.Infrastructure.csproj.CoreCompileInputs.cache

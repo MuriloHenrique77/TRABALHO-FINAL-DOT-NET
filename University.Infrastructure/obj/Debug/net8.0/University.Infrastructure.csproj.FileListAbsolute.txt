@@ -1,0 +1,17 @@
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Infrastructure.deps.json
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Infrastructure.runtimeconfig.json
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Infrastructure.dll
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Infrastructure.pdb
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Domain.dll
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\bin\Debug\net8.0\University.Domain.pdb
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.csproj.AssemblyReference.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.AssemblyInfoInputs.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.AssemblyInfo.cs
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\Universi.0BEE095E.Up2Date
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.dll
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\refint\University.Infrastructure.dll
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.pdb
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\University.Infrastructure.genruntimeconfig.cache
+E:\Trabalho-Final-Dot-Net\University.Infrastructure\obj\Debug\net8.0\ref\University.Infrastructure.dll
